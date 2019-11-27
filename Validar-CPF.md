@@ -5,6 +5,7 @@ Para isso poder adicionado uma notação em cima da propriedade. Para ler o cont
 Para criar uma restrição com base em uma expressão regular é necessário colocar uma anotação na propriedade desejada por exemplo a anotação
 
 > [RegularExpression(@"EXPRESSAO_REGULAR")]
+
 > public String CPF {get;set;}
 
 O '@' no início de uma string serve para que os caracteres de escape como '\' não sejam avaliados. Usualmente a string _"Olá\nAlex"_ iria ser mostrada em duas linhas:
