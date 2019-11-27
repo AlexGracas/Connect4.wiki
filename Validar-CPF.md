@@ -8,6 +8,8 @@ Para criar uma restrição com base em uma expressão regular é necessário col
 
 > public String CPF {get;set;}
 
+### O símbolo @
+
 O '@' no início de uma string serve para que os caracteres de escape como '\' não sejam avaliados. Usualmente a string _"Olá\nAlex"_ iria ser mostrada em duas linhas:
 
 _Olá_
