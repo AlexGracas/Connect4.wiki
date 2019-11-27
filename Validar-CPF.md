@@ -16,3 +16,6 @@ _Alex_
 
 No entanto se a string estiver @"Olá\nAlex" o resultado final da string será _Olá\nAlex_
 
+A expressão regular para um CPF com pontos e traços.
+[0-9]{3}.[0-9]{3}.[0-9]{3}-[0-9]{2}$
+
